@@ -1,0 +1,16 @@
+# Common
+.DS_Store
+Thumbs.db
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.env
+
+# Local Artifacts
+antigravity/
+.gemini/
