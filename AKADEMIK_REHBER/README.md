@@ -29,7 +29,7 @@ Unutma eğrisini yenmek için bilgiyi belirli aralıklarla tekrar etme metodudur
 Bir konuyu, hiç bilmeyen birine anlatıyormuş gibi basitleştirerek anlatma sürecidir. Eğer bir yerde takılırsanız, o noktayı tam öğrenememişsiniz demektir.
 
 > [!TIP]
-> **Not Alma & Okuma**: Daha etkili bir öğrenme süreci için [NOT_ALMA_VE_OKUMA.md](NOT_ALMA_VE_OKUMA.md) rehberini inceleyin.
+> **Stratejik Çalışma**: [Not Alma & Okuma](NOT_ALMA_VE_OKUMA.md) ve [Akademik Proje Yönetimi](PROJE_YONETIMI.md) rehberleriyle derinleşin.
 
 ---
 

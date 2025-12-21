@@ -28,7 +28,7 @@ AI ile doğru iletişim kurmak, modern dünyanın en önemli yeteneğibenliğidi
 3. **İleri Seviye**: "Few-Shot Prompting" (Örneklerle eğitme).
 
 > [!TIP]
-> **AI Araçları Kataloğu**: Tüm kategorilerdeki en iyi AI araçları için [AI_TOOLS_CATALOG.md](AI_TOOLS_CATALOG.md) dosyasını inceleyin.
+> **Gelişmiş Ekosistem**: [AI Araçları Kataloğu](AI_TOOLS_CATALOG.md) ve [AI-First Çalışma Alanı](AI_WORKSPACE.md) rehberlerini inceleyin.
 
 *   **Örnek**: "Bir veri bilimci olarak (Rol), bana Python'daki Pandas kütüphanesini (Bağlam) 3 örnekle anlat (Görev). Teknik terimleri açıkla (Kısıtlama) ve markdown formatında yaz (Format)."
 

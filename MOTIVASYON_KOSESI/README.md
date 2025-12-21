@@ -16,7 +16,7 @@ Zeka ve yetenek sabit değildir; çabayla geliştirilebilir.
 - **Gelişim Zihniyeti**: "Bu konuyu henüz anlamadım ama çalışarak öğrenebilirim."
 
 > [!TIP]
-> **Alışkanlık Takibi**: Karakterinizi inşa etmek için [ALISKANLIK_TAKIP_SISTEMI.md](ALISKANLIK_TAKIP_SISTEMI.md) rehberini kullanın.
+> **Sürdürülebilir Başarı**: [Alışkanlık Takibi](ALISKANLIK_TAKIP_SISTEMI.md) ve [Mental Sağlık & Denge](MENTAL_SAGLIK.md) rehberleriyle kendinizi koruyun.
 
 ---
 
