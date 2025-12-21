@@ -1,18 +1,32 @@
-# Katkıda Bulunma Rehberi
+# Contributing to Success-Map-8
 
-Success-Map-8'e katkıda bulunmak istediğiniz için teşekkürler! Bu proje, 8. sınıf öğrencilerinin akademik ve dijital gelişimini desteklemeyi amaçlamaktadır.
+Öncelikle bu projeye katkıda bulunmak istediğiniz için teşekkürler! Success-Map-8, topluluk desteği ile büyüyen bir ekosistemdir.
 
-## Nasıl Katkıda Bulunabilirsiniz?
+## 🚀 Nasıl Katkıda Bulunabilirsiniz?
 
-1. **İçerik Geliştirme**: Akademik rehber, kariyer analizleri veya motivasyon kaynakları ekleyerek.
-2. **Teknik Katkı**: `scripts` klasöründeki araçları geliştirerek veya yeni araçlar ekleyerek.
-3. **Hata Bildirimi**: Tespit ettiğiniz hataları Issue açarak bildirebilirsiniz.
+### 1. İçerik Geliştirme
+- Yeni rehberler ekleyebilir veya mevcutları güncelleyebilirsiniz.
+- Lütfen `_SCHEMA/rehber_sablonu.md` yapısını takip edin.
 
-## Kurallar
+### 2. Teknik Geliştirme
+- `scripts/` klasöründeki Python araçlarını geliştirebilir veya yenilerini ekleyebilirsiniz.
+- Kodunuzun temiz, yorumlanmış ve standartlara uygun olduğundan emin olun.
 
-- Eklenen içeriklerin profesyonel ve eğitici olması esastır.
-- Görsel ve metinlerde telif haklarına dikkat edilmelidir.
-- Yapay zeka ile oluşturulan içerikler kontrol edilmeli ve doğrulanmalıdır.
+### 3. Hata Bildirimi ve Fikirler
+- GitHub Issues üzerinden hata bildirebilir veya yeni özellik önerileri sunabilirsiniz.
+
+## 🛠 Geliştirme Süreci
+
+1. Projeyi fork'layın.
+2. Yeni bir branch açın (`feat/yeni-ozellik` veya `fix/hata-adi`).
+3. Değişikliklerinizi yapın.
+4. Pull Request (PR) açın.
+
+## 📄 Standartlar
+- **Markdown**: GitHub Flavored Markdown kullanın.
+- **Görseller**: `assets/` klasörüne ekleyin ve link verin.
+- **Dil**: İçerikler profesyonel ve teşvik edici bir Türkçe ile yazılmalıdır.
 
 ---
-Success-Map-8 Ekibi
+
+Together, we build the future. 🗺️
