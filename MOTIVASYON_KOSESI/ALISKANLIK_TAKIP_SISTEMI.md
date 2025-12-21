@@ -34,6 +34,16 @@ Yeni bir alışkanlık başlatıyorsanız, başlangıcı 2 dakikadan az sürmeli
 
 ---
 
+## 📅 21 Günlük LGS Elit Alışkanlık Protokolü
+
+Yeni bir rutini (Örn: Her sabah 20 paragraf çözme) beyninize kazımak için bu protokolü izleyin:
+
+- **1-7. Gün (Zorlama Evresi)**: Beyin direnç gösterir. İrade gücü (Willpower) en yüksek düzeyde kullanılmalıdır. "Neden?" sorusuna odaklanın.
+- **8-14. Gün (Kaos Evresi)**: Rutin artık eskisi kadar zor değildir ama hala otomatikleşmemiştir. Bu safhada "hatırlatıcılar" hayati önem taşır.
+- **15-21. Gün (Entegrasyon Evresi)**: Eylem artık kimliğinizin bir parçası olmaya başlar. Yapmadığınızda bir eksiklik hissedersiniz.
+
+---
+
 ## 📊 Örnek Takip Tablosu
 
 | Alışkanlık | Pzt | Sal | Çar | Per | Cum | Cmt | Paz |

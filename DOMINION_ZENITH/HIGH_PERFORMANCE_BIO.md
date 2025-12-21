@@ -18,6 +18,17 @@ Zihniniz, vücudunuzun bir parçasıdır. Eğer biyolojiniz optimize edilmemişs
 - **90 Dakika Kuralı**: Uykunuzu 90 dakikalık döngülere (REM/Derin Uyku) göre planlayın. 5 döngü (7.5 saat) idealdir.
 - **Sirkadiyen Ritim**: Her gün aynı saatte uyanmak, bilişsel fonksiyonları %30 artırır.
 
+## 🕒 Sirkadiyen Bio-Hacking Programı (LGS Edition)
+
+| Saat | Eylem | Biyolojik Amaç |
+| :--- | :--- | :--- |
+| **07:00** | Uyanış + Gün Işığı | Kortizol salınımı ve biyolojik saati kurma. |
+| **08:30 - 10:30** | **Deep Work Block 1** | Beynin en keskin (Peak) olduğu sözel/sayısal analiz saati. |
+| **12:00** | Protein Odaklı Öğle Yemeği | "Food Coma" (öğle ağırlığı) riskini azaltma. |
+| **14:00 - 16:00** | **Deep Work Block 2** | Nöral yorgunluk öncesi son yüksek verim penceresi. |
+| **21:30** | Dijital Detoks (Mavi Işık Blok) | Melatonin salınımı hazırlığı. |
+| **22:30** | Uyku | Nörotoksinlerin temizlenmesi (Glymphatic System). |
+
 ## 🥗 Bilişsel Yakıt (Nutrition for Brain)
 - **Omega-3**: Beyin dokusunun inşası ve sinaps hızı için kritik.
 - **Hidrasyon**: Beynin %80'i sudur. %2'lik bir su kaybı, odaklanmayı %20 düşürür.
