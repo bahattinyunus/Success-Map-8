@@ -35,6 +35,7 @@ Bir konuyu, hiç bilmeyen birine anlatıyormuş gibi basitleştirerek anlatma s�
 
 > [!TIP]
 > **LGS Özel**: [LGS Strateji Deposu](LGS_STRATEJI_DEPOSU.md) ile yeni nesil sorulara hükmedin.
+> **Teknik Arşiv**: [Ders Çalışma Teknikleri Ansiklopedisi](DERS_CALISMA_TEKNIKLERI_ARSIVI.md) ile öğrenme hızınızı artırın.
 > **Stratejik Yetkinlikler**: [Not Alma & Okuma](NOT_ALMA_VE_OKUMA.md), [Akademik Proje Yönetimi](PROJE_YONETIMI.md) ve [Problem Çözme Çerçeveleri](PROBLEM_COZME_CERCEVELERI.md) rehberlerini inceleyin.
 
 ---
