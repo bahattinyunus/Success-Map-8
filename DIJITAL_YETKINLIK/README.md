@@ -17,10 +17,18 @@ Geleneksel eğitim yöntemleri artık tek başına yeterli değil. Yapay zekayı
 
 ## 🧠 Prompt Engineering (Bilgi Tasarımı)
 
-AI ile doğru iletişim kurmak, modern dünyanın en önemli yeteneğidir.
+AI ile doğru iletişim kurmak, modern dünyanın en önemli yeteneğibenliğidir.
 
 ### Temel Prompt Formülü:
 `[Rol] + [Bağlam] + [Görev] + [Kısıtlamalar] + [Format]`
+
+### 🗺 Prompt Engineering Yol Haritası
+1. **Temel Seviye**: Direkt komutlar ve açık talimatlar.
+2. **Orta Seviye**: "Chain of Thought" (Adım adım düşün) tekniği.
+3. **İleri Seviye**: "Few-Shot Prompting" (Örneklerle eğitme).
+
+> [!TIP]
+> **AI Araçları Kataloğu**: Tüm kategorilerdeki en iyi AI araçları için [AI_TOOLS_CATALOG.md](AI_TOOLS_CATALOG.md) dosyasını inceleyin.
 
 *   **Örnek**: "Bir veri bilimci olarak (Rol), bana Python'daki Pandas kütüphanesini (Bağlam) 3 örnekle anlat (Görev). Teknik terimleri açıkla (Kısıtlama) ve markdown formatında yaz (Format)."
 
