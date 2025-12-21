@@ -23,9 +23,9 @@ def analyze_performance():
     
     efficiency = total_q / (total_m / 60) if total_m > 0 else 0
     
-    if efficiency > 60: return "Yüksek verimlilik bölgesindesin. Bilişsel kapasiten zirvede. Şimdi 'Derin Odaklanma' (Deep Work) seanslarını artırabilirsin."
-    elif efficiency > 30: return "Sürdürülebilir bir tempodasın. Nöroplastisiteyi artırmak için konuları 'Feynman Tekniği' ile tekrar etmeni öneririm."
-    else: return "Odaklanma kalitende dalgalanmalar var. 'Mental Sağlık' rehberindeki nefes egzersizlerini dene ve Pomodoro süresini 25 dakikaya sabitle."
+    if efficiency > 60: return "LGS Master seviyesindesin. Yeni nesil soruları eritme hızın harika. Şimdi deneme netlerini sabitlemeye odaklanmalısın."
+    elif efficiency > 30: return "İyi gidiyorsun, LGS maratonunda tempoyu koruman kritik. Matematik ve Fen branş denemelerine ağırlık vermelisin."
+    else: return "Odak süren LGS standartlarının altında kalıyor. 'LGS Strateji Deposu'ndaki hız tekniklerini incele ve süre tutarak çalış."
 
 def success_agent():
     os.system('cls' if os.name == 'nt' else 'clear')

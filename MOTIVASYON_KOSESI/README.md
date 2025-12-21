@@ -17,7 +17,13 @@
 ## 🎯 Stratejik Yaklaşım
 Motivasyon kısa süreli bir yakıttır; disiplin ise sizi hedefe taşıyan motordur. Bu modül, zihniyetinizi (mindset) başarıya programlamak için geliştirilmiştir.
 
-## 🧠 Growth Mindset (Gelişim Zihniyeti)
+## 🧠 LGS Zihniyeti ve Psikolojik Hazırlık
+
+LGS sadece akademik bir sınav değil, aynı zamanda bir duygu yönetimi sürecidir.
+
+- **Stres Yönetimi**: Sınav kaygısını kontrol altına almak için "Nefes Egzersizleri" ve "Görselleştirme" tekniklerini kullanın.
+- **Disiplin**: Motivasyonun azaldığı anlarda sizi çalışma masasına döndürecek olan tek şey kurduğunuz düzendir.
+- **Uyku ve Odak**: 8. sınıf öğrencisi için beyin gelişiminin zirve yaptığı bu dönemde uyku kalitesi en büyük "hack"tir.
 
 Zeka ve yetenek sabit değildir; çabayla geliştirilebilir. 
 - **Sabit Zihniyet**: "Matematiğim kötü, asla yapamam."

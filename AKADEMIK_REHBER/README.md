@@ -34,6 +34,7 @@ Unutma eğrisini yenmek için bilgiyi belirli aralıklarla tekrar etme metodudur
 Bir konuyu, hiç bilmeyen birine anlatıyormuş gibi basitleştirerek anlatma sürecidir. Eğer bir yerde takılırsanız, o noktayı tam öğrenememişsiniz demektir.
 
 > [!TIP]
+> **LGS Özel**: [LGS Strateji Deposu](LGS_STRATEJI_DEPOSU.md) ile yeni nesil sorulara hükmedin.
 > **Stratejik Yetkinlikler**: [Not Alma & Okuma](NOT_ALMA_VE_OKUMA.md), [Akademik Proje Yönetimi](PROJE_YONETIMI.md) ve [Problem Çözme Çerçeveleri](PROBLEM_COZME_CERCEVELERI.md) rehberlerini inceleyin.
 
 ---
