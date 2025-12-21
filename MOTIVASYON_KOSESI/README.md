@@ -1,18 +1,50 @@
 <div align="center">
 
-![Motivation Banner](../assets/motivation_banner.png)
+![Motivasyon Banner](../assets/motivation_banner.png)
 
-# 🔥 Motivasyon Köşesi
-
-"Güneşli günleri bekleme, yağmurda dans etmeyi öğren."
+# 🔥 MOTİVASYON KÖŞESİ
+### "Zihinsel Dayanıklılık ve Gelişim Odaklılık"
 
 </div>
 
-## ✨ İlham Kaynakları
-*   **Başarı Hikayeleri**: Sıfırdan zirveye çıkanların ortak özellikleri.
-*   **Stres Yönetimi**: Sınav stresiyle başa çıkma ve mindfulness.
-*   **Growth Mindset**: Hatalardan öğrenme ve gelişim zihniyeti.
-*   **Kitap & Film Önerileri**: Vizyon geliştiren kaynaklar.
+---
 
-## 🌟 Hatırlatma
-En büyük zafer, hiç düşmemek değil; her düştüğünde ayağa kalkmaktır.
+## 🧠 Growth Mindset (Gelişim Zihniyeti)
+
+Zeka ve yetenek sabit değildir; çabayla geliştirilebilir. 
+- **Sabit Zihniyet**: "Matematiğim kötü, asla yapamam."
+- **Gelişim Zihniyeti**: "Bu konuyu henüz anlamadım ama çalışarak öğrenebilirim."
+
+---
+
+## 📚 İlham Kaynakları (Seçki)
+
+Kendi zihniyetinizi beslemek için bu kaynakları inceleyebilirsiniz:
+
+### Kitaplar
+1. **Atomik Alışkanlıklar** - James Clear (Küçük değişikliklerin büyük gücü)
+2. **Mindset** - Carol Dweck (Gelişim zihniyetinin temeli)
+3. **Pürdikkat (Deep Work)** - Cal Newport (Odaklanma sanatı)
+
+### Kanallar & Podcastler
+- **Barış Özcan**: Teknoloji, sanat ve tasarım hikayeleri.
+- **The Diary of a CEO**: Başarılı insanların hayat dersleri.
+
+---
+
+## 🧘‍♂️ Zihinsel Sağlık ve Denge
+
+Başarı, tükenmişlik (burnout) ile gelmemeli.
+- **Uyku**: Beyninizin "temizlik" süreci. Günde en az 7-8 saat.
+- **Meditasyon**: Odaklanmayı artırır ve stresi azaltır.
+- **Fiziksel Hareket**: Sağlıklı kafa, sağlıklı vücutta bulunur.
+
+---
+
+<div align="center">
+
+> "Dünün üstünde duran birisi, bugünün tadını çıkaramaz."
+
+[⬅ Ana Sayfaya Dön](../README.md)
+
+</div>

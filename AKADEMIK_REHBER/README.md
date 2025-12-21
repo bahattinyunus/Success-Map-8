@@ -1,18 +1,56 @@
 <div align="center">
 
-![Academic Banner](../assets/academic_banner.png)
+![Akademik Rehber Banner](../assets/academic_banner.png)
 
-# 📚 Akademik Rehber
-
-"Bilgi güçtür, ancak doğru stratejiyle uygulandığında zafer getirir."
+# 📚 AKADEMİK REHBER
+### "Veri Odaklı ve Stratejik Öğrenme Merkezi"
 
 </div>
 
-## 🎯 Stratejik Başlıklar
-*   **LGS Çalışma Stratejileri**: Hangi derse nasıl çalışılmalı?
-*   **Verimli Ders Çalışma**: Pomodoro, Feynman ve SQ3R teknikleri.
-*   **AI Destekli Öğrenme**: Yapay zekaya nasıl soru sorulur? (Ders özelinde PROMPT örnekleri)
-*   **Takip Çizelgeleri**: Haftalık ve aylık gelişim izleme.
+---
 
-## 🚀 LGS Mastery
-LGS bir maraton değil, doğru tempoyla koşulan bir yarıştır. Bu klasördeki rehberleri kullanarak kendi çalışma sistemini optimize edebilirsin.
+## 🎯 Giriş
+
+Akademik başarı, sadece çok çalışmakla değil, **doğru yöntemleri disiplinli bir şekilde uygulamakla** gelir. Bu bölümde, öğrenme sürecinizi optimize edecek bilimsel kanıtlı metodları ve araçları bulacaksınız.
+
+---
+
+## 🧠 Stratejik Öğrenme Metodları
+
+### 1. Active Recall (Aktif Hatırlama)
+Bilgiyi sadece okumak yerine, kendinizi test ederek beyninizden bilgiyi geri çağırma sürecidir. 
+- **Uygulama**: Kitabı kapatın ve az önce ne okuduğunuzu yüksek sesle anlatın.
+
+### 2. Spaced Repetition (Aralıklı Tekrar)
+Unutma eğrisini yenmek için bilgiyi belirli aralıklarla tekrar etme metodudur.
+- **Araçlar**: [Anki](https://apps.ankiweb.net/), Quizlet.
+
+### 3. Feynman Tekniği
+Bir konuyu, hiç bilmeyen birine anlatıyormuş gibi basitleştirerek anlatma sürecidir. Eğer bir yerde takılırsanız, o noktayı tam öğrenememişsiniz demektir.
+
+---
+
+## 📝 LGS & Sınav Stratejileri
+
+LGS sadece bir sınav değil, bir **psikolojik dayanıklılık** testidir.
+- **Deneme Analizi**: Yanlış yaptığınız soruların hangi konudan olduğunu belirleyin ve o hafta sadece o konuya odaklanın.
+- **Süre Yönetimi**: Turlama tekniğini kullanarak önce kolay soruları bitirin.
+
+> [!TIP]
+> **LGS Takip Scripti**: `scripts/lgs_tracker.py` dosyasını kullanarak hedeflerinizi ve deneme sonuçlarınızı takip edebilirsiniz.
+
+---
+
+## 🤖 AI Destekli Çalışma
+
+Yapay zekayı bir "özel öğretmen" gibi kullanın:
+- **Özetleme**: "Aşağıdaki metni 5 maddede bir ortaokul öğrencisinin anlayacağı şekilde özetle."
+- **Soru Üretme**: "Bu konudan 5 adet zor seviyede çoktan seçmeli soru hazırla."
+
+---
+
+<div align="center">
+
+[⬅ Ana Sayfaya Dön](../README.md)
+
+</div>

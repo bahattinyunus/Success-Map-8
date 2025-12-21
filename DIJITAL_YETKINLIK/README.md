@@ -1,18 +1,51 @@
 <div align="center">
 
-![Digital Banner](../assets/digital_banner.png)
+![Dijital Yetkinlik Banner](../assets/digital_banner.png)
 
-# 💻 Dijital Yetkinlik
-
-"Teknolojiyi tüketen değil, teknolojiyle üreten bir nesil."
+# 🤖 DİJİTAL YETKİNLİK
+### "Yapay Zeka ve Verimlilik Ekosistemi"
 
 </div>
 
-## 🛠 Teknik Alanlar
-*   **AI Prompting**: Yapay zeka ile etkili iletişim kurma sanatı.
-*   **Dijital Üretkenlik**: Notion, Canva, Obsidian gibi araçların kullanımı.
-*   **Güvenli İnternet**: Dijital ayak izi ve siber güvenlik bilinci.
-*   **Temel Kodlama & Veri**: Geleceğin ortak dili.
+---
 
-## 🔧 Araç Çantası
-Dijital beceriler, günümüzün en büyük süper gücüdür.
+## 🚀 Neden Dijital Yetkinlik?
+
+Geleneksel eğitim yöntemleri artık tek başına yeterli değil. Yapay zekayı (AI) ve dijital araçları ustalıkla kullanan bireyler, iş yüklerini %50'ye kadar azaltabilirler.
+
+---
+
+## 🧠 Prompt Engineering (Bilgi Tasarımı)
+
+AI ile doğru iletişim kurmak, modern dünyanın en önemli yeteneğidir.
+
+### Temel Prompt Formülü:
+`[Rol] + [Bağlam] + [Görev] + [Kısıtlamalar] + [Format]`
+
+*   **Örnek**: "Bir veri bilimci olarak (Rol), bana Python'daki Pandas kütüphanesini (Bağlam) 3 örnekle anlat (Görev). Teknik terimleri açıkla (Kısıtlama) ve markdown formatında yaz (Format)."
+
+---
+
+## 🛠 Temel Araç Seti
+
+| Araç | Kategori | Kullanım Amacı |
+| :--- | :--- | :--- |
+| **ChatGPT / Claude** | LLM | Metin üretimi, kodlama, brainstorming. |
+| **Notion** | Not Alma | Akademik ajanda ve bilgi veritabanı. |
+| **Canva** | Tasarım | Sunum ve görsel materyal hazırlama. |
+| **Perplexity AI** | Araştırma | Kaynakçalı ve güncel web araştırması. |
+
+---
+
+## 🛡 Dijital Güvenlik & Hijyen
+
+- **Şifre Yönetimi**: Her platform için benzersiz ve güçlü şifreler kullanın.
+- **Dijital Detoks**: Çalışma saatlerinde odaklanmayı artırmak için sosyal medya kısıtlayıcıları kullanın.
+
+---
+
+<div align="center">
+
+[⬅ Ana Sayfaya Dön](../README.md)
+
+</div>
