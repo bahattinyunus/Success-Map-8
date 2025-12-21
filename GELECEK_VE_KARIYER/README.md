@@ -57,7 +57,7 @@ Yapay zeka araçlarını (v0, Cursor, Midjourney) aktif olarak kullanan "tek ki�
 - **Ölçeklenebilirlik**: Küresel bir pazara tek bir bilgisayar ile ulaşılabilir.
 
 > [!TIP]
-> **Kariyer Yol Bulucu**: Kendi rotanızı çizmek için `scripts/career_pathfinder.py` aracını kullanın.
+> **Kariyer Yol Bulucu**: [Kariyer Yol Bulucu](../scripts/career_pathfinder.py) aracını kullanın veya [Finansal Okuryazarlık](FINANSAL_OKURYAZARLIK.md) rehberini inceleyin.
 
 ---
 
