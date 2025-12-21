@@ -15,6 +15,9 @@ Zeka ve yetenek sabit değildir; çabayla geliştirilebilir.
 - **Sabit Zihniyet**: "Matematiğim kötü, asla yapamam."
 - **Gelişim Zihniyeti**: "Bu konuyu henüz anlamadım ama çalışarak öğrenebilirim."
 
+> [!TIP]
+> **Alışkanlık Takibi**: Karakterinizi inşa etmek için [ALISKANLIK_TAKIP_SISTEMI.md](ALISKANLIK_TAKIP_SISTEMI.md) rehberini kullanın.
+
 ---
 
 ## 📚 İlham Kaynakları (Seçki)

@@ -47,6 +47,20 @@ Teknoloji ne kadar gelişirse gelişsin, insan olmaya dair bu yetenekler paha bi
 
 ---
 
+## 🦄 Solo-Girişimcilik ve AI-Native Kariyerler
+
+Yapay zeka araçlarını (v0, Cursor, Midjourney) aktif olarak kullanan "tek kişilik dev kadrolar" (Solopreneurs) geleceğin milyar dolarlık şirketlerini kuracak.
+
+### Neden Solo-Girişimcilik?
+- **Düşük Maliyet**: AI sayesinde çalışan maliyetleri minimize edilir.
+- **Hız**: Fikirden ürüne geçiş süresi AI ile günler mertebesine iner.
+- **Ölçeklenebilirlik**: Küresel bir pazara tek bir bilgisayar ile ulaşılabilir.
+
+> [!TIP]
+> **Kariyer Yol Bulucu**: Kendi rotanızı çizmek için `scripts/career_pathfinder.py` aracını kullanın.
+
+---
+
 <div align="center">
 
 [⬅ Ana Sayfaya Dön](../README.md)

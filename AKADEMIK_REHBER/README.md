@@ -28,6 +28,9 @@ Unutma eğrisini yenmek için bilgiyi belirli aralıklarla tekrar etme metodudur
 ### 3. Feynman Tekniği
 Bir konuyu, hiç bilmeyen birine anlatıyormuş gibi basitleştirerek anlatma sürecidir. Eğer bir yerde takılırsanız, o noktayı tam öğrenememişsiniz demektir.
 
+> [!TIP]
+> **Not Alma & Okuma**: Daha etkili bir öğrenme süreci için [NOT_ALMA_VE_OKUMA.md](NOT_ALMA_VE_OKUMA.md) rehberini inceleyin.
+
 ---
 
 ## 📝 LGS & Sınav Stratejileri
