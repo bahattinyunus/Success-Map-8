@@ -2,16 +2,21 @@
 
 ![Akademik Rehber Banner](../assets/academic_banner.png)
 
-# 📚 AKADEMİK REHBER
-### "Veri Odaklı ve Stratejik Öğrenme Merkezi"
+<div align="center">
+
+![Academic Excellence](..//assets/zenith_academic.png)
+
+# 🎓 AKADEMİK REHBER: EXCELLENCE ENGINE
+### "Yüksek Performanslı Öğrenme ve Sınav Egemenliği"
 
 </div>
+<br>
 
 ---
 
-## 🎯 Giriş
-
-Akademik başarı, sadece çok çalışmakla değil, **doğru yöntemleri disiplinli bir şekilde uygulamakla** gelir. Bu bölümde, öğrenme sürecinizi optimize edecek bilimsel kanıtlı metodları ve araçları bulacaksınız.
+## 🎯 Stratejik Yaklaşım
+Akademik başarı, sadece çok çalışmak değil; bilişsel süreçleri, zamanı ve kaynakları bir **mühendislik hassasiyetiyle** yönetmektir.
+ yöntemleri disiplinli bir şekilde uygulamakla** gelir. Bu bölümde, öğrenme sürecinizi optimize edecek bilimsel kanıtlı metodları ve araçları bulacaksınız.
 
 ---
 

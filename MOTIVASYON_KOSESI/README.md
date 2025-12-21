@@ -2,12 +2,20 @@
 
 ![Motivasyon Banner](../assets/motivation_banner.png)
 
-# 🔥 MOTİVASYON KÖŞESİ
-### "Zihinsel Dayanıklılık ve Gelişim Odaklılık"
+<div align="center">
+
+![Motivation & Growth](..//assets/zenith_motivation.png)
+
+# 🔥 MOTİVASYON KÖŞESİ: DISCIPLINE HUB
+### "Zihinsel Dayanıklılık ve Sürekli Gelişim Labs"
 
 </div>
+<br>
 
 ---
+
+## 🎯 Stratejik Yaklaşım
+Motivasyon kısa süreli bir yakıttır; disiplin ise sizi hedefe taşıyan motordur. Bu modül, zihniyetinizi (mindset) başarıya programlamak için geliştirilmiştir.
 
 ## 🧠 Growth Mindset (Gelişim Zihniyeti)
 

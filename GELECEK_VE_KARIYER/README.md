@@ -2,15 +2,20 @@
 
 ![Gelecek ve Kariyer Banner](../assets/career_banner.png)
 
-# 🚀 GELECEK VE KARİYER
-### "Yarının Dünyasında Kendi Rotanı Çiz"
+<div align="center">
+
+![Career & Future](..//assets/zenith_career.png)
+
+# 🚀 GELECEK VE KARİYER: ARCHITECTURE
+### "Geleceğin Meslekleri ve Stratejik Yaşam Tasarımı"
 
 </div>
+<br>
 
 ---
 
-## 🧭 Vizyon: Yetenek Madenciliği
-
+## 🎯 Stratejik Yaklaşım
+Kariyeriniz bir tesadüf değil, bir tasarımdır. Bu modül, veri odaklı öngörüler ve kişisel gelişim analizleri ile geleceğinizi inşa etmenize yardımcı olur.
 Geleceğin dünyasında "meslekler" değil, "yetenekler" konuşulacak. Statik bir kariyer planı yerine dinamik bir yetenek portföyü inşa etmelisiniz.
 
 ---

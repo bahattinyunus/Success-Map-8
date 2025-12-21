@@ -2,10 +2,20 @@
 
 ![Dijital Yetkinlik Banner](../assets/digital_banner.png)
 
-# 🤖 DİJİTAL YETKİNLİK
-### "Yapay Zeka ve Verimlilik Ekosistemi"
+<div align="center">
+
+![Digital Competence](..//assets/zenith_digital.png)
+
+# 💻 DİJİTAL YETKİNLİK: AI INTEGRATION
+### "Yapay Zeka Çağında Üretkenlik ve Teknoloji Ustalığı"
 
 </div>
+<br>
+
+---
+
+## 🎯 Stratejik Yaklaşım
+Yapay zeka artık bir opsiyon değil, bir zorunluluktur. Bu modül, en gelişmiş AI araçlarını ve iş akışlarını hayatınıza entegre etmeniz için tasarlanmıştır.
 
 ---
 
