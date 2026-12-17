@@ -130,7 +130,7 @@ Sınav yaklaştıkça odağınızı şu şekilde daraltın:
 
 ---
 
-## � Katkıda Bulunun ve Egemen Olun
+## • Katkıda Bulunun ve Egemen Olun
 Success Map, topluluğun zekasıyla büyür. Kendi stratejilerinizi eklemek veya sistemi geliştirmek için [CONTRIBUTING.md](CONTRIBUTING.md) rehberine göz atın.
 
 <div align="center">
